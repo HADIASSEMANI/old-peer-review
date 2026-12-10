@@ -23,7 +23,7 @@
     "@mantine/notifications": "^7.14.2",
     "@pmmmwh/react-refresh-webpack-plugin": "^0.5.15",
     "axios": "^1.7.7",
-    "bcrypt": "^5.1.1",
+    "bcrypt": "^6.0.0",
     "body-parser": "^1.20.9",
     "css-loader": "^7.1.2",
     "express": "^4.22.3",
